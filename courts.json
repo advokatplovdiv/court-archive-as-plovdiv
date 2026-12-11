@@ -1,7 +1,6 @@
 {
- "as_plovdiv": "https://plovdiv-as.justice.bg/bg/2465",
- "as_sofia": "https://sofia-as.justice.bg/bg/18975",
- "as_varna": "https://varna-as.justice.bg/bg/2325",
- "as_burgas": "https://burgas-as.justice.bg/bg/case-info/actove",
- "as_vtarnovo": "https://vtarnovo-as.justice.bg/bg/2395"
+  "as_plovdiv": "https://plovdiv-as.justice.bg/bg/2465",
+  "as_varna": "https://varna-as.justice.bg/bg/2325",
+  "as_burgas": "https://burgas-as.justice.bg/bg/case-info/actove",
+  "as_vtarnovo": "https://vtarnovo-as.justice.bg/bg/2395"
 }
